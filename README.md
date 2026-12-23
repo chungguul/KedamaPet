@@ -4,6 +4,8 @@ Windows 바탕화면에서 걷고, 창 위에 앉고, 음악에 맞춰 춤추는
 
 **[Windows x64 다운로드](https://github.com/chungguul/KedamaPet/releases/download/v0.1/KedamaPet-v0.1.0-win-x64.zip)** · [v0.1 릴리즈](https://github.com/chungguul/KedamaPet/releases/tag/v0.1)
 
+[![Made with Slint](https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png)](https://slint.dev/)
+
 ## 모션 미리보기
 
 | 쓰다듬기 | 삐짐과 화해 | 창 위로 기어오르기 | 아미야 댄스 |
@@ -22,7 +24,9 @@ Windows 바탕화면에서 걷고, 창 위에 앉고, 음악에 맞춰 춤추는
 > 이 버전은 코드 서명이 없어 [Microsoft Defender SmartScreen](https://learn.microsoft.com/ko-kr/windows/apps/package-and-deploy/smartscreen-reputation) 경고가 표시될 수 있습니다.  
 > 이 저장소의 [공식 릴리즈](https://github.com/chungguul/KedamaPet/releases/tag/v0.1)에서 받은 ZIP의 SHA-256이 게시된 값과 일치하고 출처를 신뢰하는 경우에만 **추가 정보 → 실행**을 선택합니다. 실행 버튼이 없으면 보안 설정을 해제하지 말고 실행을 중단합니다.
 
-설정 창에는 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)이 필요합니다. 설정 창이 열리지 않으면 런타임 설치 여부를 확인합니다.
+설정 창은 Rust + Slint로 구현했습니다. WebView2 설치가 필요하지 않습니다.
+
+기존 v0.1에서 업데이트할 때는 펫을 종료한 뒤 새 폴더에 압축을 해제합니다. 기존 설정은 유지됩니다. 자동 실행을 사용하는 경우 새 위치에서 다시 등록합니다.
 
 ## 기본 조작
 
