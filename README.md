@@ -4,6 +4,12 @@ Windows 바탕화면에서 걷고, 창 위에 앉고, 음악에 맞춰 춤추는
 
 **[Windows x64 다운로드](https://github.com/chungguul/KedamaPet/releases/download/v0.1/KedamaPet-v0.1.0-win-x64.zip)** · [v0.1 릴리즈](https://github.com/chungguul/KedamaPet/releases/tag/v0.1)
 
+## 모션 미리보기
+
+| 쓰다듬기 | 삐짐과 화해 | 창 위로 기어오르기 | 아미야 댄스 |
+| :---: | :---: | :---: | :---: |
+| <img src="motions/pet.webp" width="180" alt="쓰다듬으면 눈을 감고 웃는 케다마"> | <img src="motions/sulk.webp" width="180" alt="등을 돌리고 앉았다가 슬쩍 돌아보는 케다마"> | <img src="motions/climb.webp" width="180" alt="양손으로 창 윗변을 잡고 올라오는 케다마"> | <img src="motions/dance.webp" width="180" alt="음악에 맞춰 양팔을 흔들며 춤추는 케다마"> |
+
 ## 설치 및 실행
 
 1. 릴리즈의 **Assets**에서 `KedamaPet-v0.1.0-win-x64.zip`을 다운로드합니다.
