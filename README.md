@@ -17,6 +17,11 @@ Windows 바탕화면에서 걷고, 창 위에 앉고, 음악에 맞춰 춤추는
 3. `KedamaPet.exe`를 실행합니다. 별도 설치 과정은 없습니다.
 4. 작업 표시줄 알림 영역에서 **Kedama Pet 아이콘을 좌클릭**하면 설정 창이 열립니다. 아이콘이 보이지 않으면 숨겨진 아이콘 목록을 확인합니다.
 
+> [!IMPORTANT]
+> **Windows 실행 경고**  
+> 이 버전은 코드 서명이 없어 [Microsoft Defender SmartScreen](https://learn.microsoft.com/ko-kr/windows/apps/package-and-deploy/smartscreen-reputation) 경고가 표시될 수 있습니다.  
+> 이 저장소의 [공식 릴리즈](https://github.com/chungguul/KedamaPet/releases/tag/v0.1)에서 받은 ZIP의 SHA-256이 게시된 값과 일치하고 출처를 신뢰하는 경우에만 **추가 정보 → 실행**을 선택합니다. 실행 버튼이 없으면 보안 설정을 해제하지 말고 실행을 중단합니다.
+
 설정 창에는 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)이 필요합니다. 설정 창이 열리지 않으면 런타임 설치 여부를 확인합니다.
 
 ## 기본 조작
